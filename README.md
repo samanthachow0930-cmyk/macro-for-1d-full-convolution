@@ -1,6 +1,6 @@
-# 1-D Full Convolution Macro on the Basys 3 FPGA
+# DSP-free 1-D Full Convolution Macro on the Basys 3 FPGA
 
-A hardware macro that computes the **one-dimensional full convolution** of a 128-sample input with a programmable 6-tap kernel on a Digilent Basys 3 (Artix-7 `xc7a35tcpg236-1`). The core runs at **333.33 MHz (3.000 ns)** and finishes **20 clock cycles after `start`**. It uses no multiplier operator and no DSP slice is needed by design.
+A hardware macro that computes the **one-dimensional full convolution** of a 128-sample input with a programmable 6-tap kernel on a Digilent Basys 3 (Artix-7 `xc7a35tcpg236-1`). The core runs at **333.33 MHz (3.000 ns)** with end-to-end latency **20 clock cycles**. It uses no multiplier operator and no DSP slice is needed by design.
 
 ```
 C[n] = sum_{j=0..5} K[j] * x[n-5+j],   n = 0 .. 132,   x[i] = 0 for i < 0 or i > 127
