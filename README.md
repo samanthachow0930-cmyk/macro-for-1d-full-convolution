@@ -1,7 +1,5 @@
 # 1-D Full Convolution Macro on the Basys 3 (Distributed Arithmetic, No DSP)
 
-ELEC 4320 Final Project, Group 8 (Chow Yuet Hey, Li Sin Hang)
-
 A 1-D full convolution macro for **128 unsigned 16-bit samples** and a **user-programmable 6-tap, 16-bit kernel**, implemented on the Digilent Basys 3 (Artix-7 `xc7a35tcpg236-1`). It uses **distributed arithmetic (DA)** with **no DSP slices**, produces **133 outputs of 35 bits**, and closes timing at a **333.33 MHz (3.000 ns)** core clock.
 
 ## Key results
